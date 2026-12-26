@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portofolio Natasya</title>
+<meta name="claude:search" content="Website portofolio pribadi bergaya pastel dreamy dengan panel kaca buram, judul serif miring, kupu-kupu dan hati yang melayang, serta pola kotak-kotak. Halaman berpindah per bagian seperti slide: beranda, tentang, pendidikan, sertifikasi, skill, organisasi, empat proyek aplikasi, dan kontak. Proyek bisa diklik untuk melihat detail, galeri, dan prototipe yang bisa diketuk.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Dreamy pastel glass: frosted panels over drifting mint/sky/lilac/pink light, serif italic titles, pink tags, butterflies & checker accents */
+:root{color-scheme:light;--bg:#E9F1F4;--ink:#22253A;--sub:#4E5368;--pink:#FF8CC6;--pinkS:#FFD0E6;--lilac:#C9B6FF;--mint:#9FEBD1;--sky:#A9D8FF;--lime:#D6F57E;--glass:rgba(255,255,255,.42);--gline:rgba(255,255,255,.75);--serif:"Cormorant Garamond",Georgia,serif;--sans:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--sans);overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.05}
+p{margin:0}img{max-width:100%;display:block}a{color:inherit}button{font-family:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.sky i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.85;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(60px,-40px) scale(1.15)}}
+.fly{position:fixed;z-index:1;pointer-events:none;animation:flap 6s ease-in-out infinite}
+@keyframes flap{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-22px) rotate(6deg)}}
+.fly svg .w{transform-origin:50% 50%;animation:wing .9s ease-in-out infinite alternate}
+@keyframes wing{to{transform:scaleX(.55)}}
+.check{position:fixed;z-index:1;pointer-events:none;width:120px;height:30px;background:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/15px 15px;opacity:.85}
+</style>
+<div class="sky" aria-hidden="true">
+  <i style="width:520px;height:520px;background:var(--mint);left:-120px;top:-80px"></i>
+  <i style="width:460px;height:460px;background:var(--sky);right:-100px;top:10%;animation-delay:-6s"></i>
+  <i style="width:420px;height:420px;background:var(--lilac);left:30%;bottom:-160px;animation-delay:-3s"></i>
+  <i style="width:300px;height:300px;background:var(--pinkS);right:18%;bottom:6%;animation-delay:-9s"></i>
+  <i style="width:240px;height:240px;background:var(--lime);left:12%;top:45%;opacity:.55;animation-delay:-12s"></i>
+</div>
+<div class="fly" style="right:6%;top:16%" aria-hidden="true"><svg width="64" height="54" viewBox="0 0 64 54"><g class="w"><path d="M32 27C22 6 4 2 3 14c-1 10 12 14 29 13z" fill="#FF9FD0"/><path d="M32 27C42 6 60 2 61 14c1 10-12 14-29 13z" fill="#FFB8DC"/><path d="M32 28C20 30 8 40 14 48c6 7 14-6 18-20z" fill="#E68BFF"/><path d="M32 28c12 2 24 12 18 20-6 7-14-6-18-20z" fill="#F0A6FF"/></g><rect x="30.5" y="16" width="3" height="24" rx="1.5" fill="#7A3B8F"/></svg></div>
+<div class="fly" style="left:4%;bottom:14%;animation-delay:-2s" aria-hidden="true"><svg width="46" height="40" viewBox="0 0 64 54"><g class="w"><path d="M32 27C22 6 4 2 3 14c-1 10 12 14 29 13z" fill="#C9A6FF"/><path d="M32 27C42 6 60 2 61 14c1 10-12 14-29 13z" fill="#DCC4FF"/><path d="M32 28C20 30 8 40 14 48c6 7 14-6 18-20z" fill="#FF9FD0"/><path d="M32 28c12 2 24 12 18 20-6 7-14-6-18-20z" fill="#FFC2E1"/></g><rect x="30.5" y="16" width="3" height="24" rx="1.5" fill="#5B3B8F"/></svg></div>
+<div class="check" style="left:2%;top:58%"></div><div class="check" style="right:3%;bottom:8%"></div>
+
+<style>
+.top{position:fixed;z-index:20;left:0;right:0;top:0;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;justify-content:space-between;align-items:center;gap:12px;pointer-events:none}
+.top>*{pointer-events:auto}
+.tag{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:12px;letter-spacing:.06em;padding:7px 16px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(255,90,170,.7)}
+.menu{display:flex;gap:4px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--gline);border-radius:999px;padding:5px}
+.menu a{text-decoration:none;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;color:var(--sub);transition:.3s}
+.menu a.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 6px 16px -8px rgba(40,50,90,.35)}
+.dots{position:fixed;z-index:20;right:max(14px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.dots a{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.75);border:1.5px solid rgba(34,37,58,.25);transition:.3s}
+.dots a.on{background:var(--pink);border-color:var(--pink);transform:scale(1.35)}
+@media(max-width:760px){.menu a{padding:8px 10px;font-size:13px}.dots{display:none}.tag{display:none}}
+</style>
+<header class="top"><span class="tag">INFORMATICS</span><nav class="menu" id="menu"><a href="#home" data-g="home">Home</a><a href="#about" data-g="about">About</a><a href="#project-bs" data-g="project">Project</a><a href="#contact" data-g="contact">Contact</a></nav></header>
+<nav class="dots" id="dots" aria-label="Navigasi halaman"></nav>
+
+<style>
+.slide{position:relative;z-index:2;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;padding-block:calc(84px + env(safe-area-inset-top,0px)) 48px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.frame{width:100%;max-width:1200px;margin:0 auto;background:var(--glass);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1.5px solid var(--gline);border-radius:34px;padding:clamp(22px,4vw,48px);box-shadow:0 30px 80px -40px rgba(60,70,120,.45);position:relative;transition:filter .8s,transform .8s,opacity .8s}
+.slide.pre .frame{filter:blur(10px);transform:scale(.97);opacity:.6}
+.ttl{display:inline-block;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(40px,6vw,74px);color:#fff;text-shadow:0 2px 14px rgba(70,80,140,.35);padding:4px 26px 10px;border:1.5px solid rgba(255,255,255,.9);border-radius:22px;background:rgba(255,255,255,.2);letter-spacing:.005em}
+.pg{position:absolute;left:clamp(22px,4vw,48px);bottom:18px;font-size:12px;color:var(--sub);font-style:italic;font-family:var(--serif);font-size:16px}
+.g2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:center}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid #fff}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.pinkb{background:var(--pink);color:#fff;box-shadow:0 10px 24px -10px rgba(255,90,170,.8)}
+.whiteb{background:#fff;color:var(--ink)}
+.heart{position:absolute;pointer-events:none;animation:flap 5s ease-in-out infinite}
+@media(max-width:860px){.g2{grid-template-columns:1fr}}
+</style>
+
+<main>
+<!-- HOME -->
+<style>
+.cover{text-align:center;padding-block:36px 24px}@media(min-width:861px){.cover{margin-right:min(22vw,270px)}}
+.arc{font-size:13px;letter-spacing:.28em;font-weight:600;color:var(--sub)}
+.big{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(64px,11vw,150px);line-height:.95;color:#fff;text-shadow:0 4px 30px rgba(70,80,160,.35);margin-top:6px}
+.who{font-size:clamp(20px,2.4vw,28px);font-weight:600;margin-top:10px;background:linear-gradient(90deg,#FF5FA8,#9B6BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{margin-top:6px;font-size:17px;color:var(--sub)}.role b{color:var(--ink)}
+.meimg{position:absolute;right:4%;bottom:0;width:min(300px,26vw);filter:drop-shadow(0 20px 30px rgba(60,60,120,.3))}
+.soc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.soc a,.soc button{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:999px;padding:0 16px;min-height:42px;cursor:pointer;color:var(--ink)}
+@media(max-width:860px){.meimg{position:relative;right:auto;margin:18px auto 0;width:220px}}
+</style>
+<section class="slide" id="home"><div class="frame">
+  <div class="cover">
+    <p class="arc">UI/UX DESIGNER &amp; FRONTEND DEVELOPER</p>
+    <h1 class="big">Portofolio</h1>
+    <p class="who">Natasya Magdalena Tambunan</p>
+    <p class="role">Mahasiswa tingkat akhir <b>D-III Teknologi Informasi</b> · Institut Teknologi Del</p>
+    <div class="soc"><button data-copy="tambunantasya2005@gmail.com">✉ tambunantasya2005@gmail.com</button><a href="https://www.linkedin.com/in/natasyatambunan/">in · natasyatambunan</a><a href="https://github.com/natasyatambunan">⌘ github.com/natasyatambunan</a></div>
+    <div style="margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn pinkb" href="#project-bs">Lihat proyek ♡</a><a class="btn whiteb" href="#about">Kenalan dulu →</a></div>
+  </div>
+  <img class="meimg" src="i/me.webp" alt="Foto Natasya">
+  <svg class="heart" style="left:6%;top:14%" width="44" height="40" viewBox="0 0 24 22"><path d="M12 21S1 14 1 7a5.5 5.5 0 0 1 11-1 5.5 5.5 0 0 1 11 1c0 7-11 14-11 14z" fill="#FF9FD0"/></svg>
+  <span class="pg">Page 01 | Portofolio</span>
+</div></section>
+
+<!-- ABOUT -->
+<style>
+.archf{border-radius:200px 200px 26px 26px;overflow:hidden;background:linear-gradient(180deg,#FFD6EA,#CBB8FF);aspect-ratio:3/4;max-width:330px;margin:0 auto;border:6px solid rgba(255,255,255,.85);box-shadow:0 26px 50px -26px rgba(80,70,150,.6)}
+.archf img{width:100%;height:100%;object-fit:cover;object-position:top}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.facts div{background:rgba(255,255,255,.7);border:1px solid #fff;border-radius:18px;padding:12px 14px}
+.facts b{display:block;font-size:22px;color:#E0479A}.facts span{font-size:12.5px;color:var(--sub)}
+</style>
+<section class="slide" id="about"><div class="frame"><div class="g2">
+  <div><h2 class="ttl">About Me</h2>
+    <p style="font-weight:700;font-size:18px;margin-top:22px">Hai, aku Natasya! ✨</p>
+    <p style="margin-top:8px;color:var(--sub);font-size:16px">Mahasiswa tingkat akhir D-III Teknologi Informasi di Institut Teknologi Del yang berfokus pada UI/UX design. Aku suka merancang alur dan tampilan aplikasi di Figma, lalu ikut membangunnya dengan Flutter dan Laravel bersama tim. Karena terlibat dari desain sampai implementasi, aku terbiasa membuat desain yang konsisten dan bisa langsung dikerjakan programmer.</p>
+    <div class="facts"><div><b>4</b><span>aplikasi dirancang</span></div><div><b>50+</b><span>layar di Figma</span></div><div><b>3</b><span>sertifikasi</span></div></div>
+    <p style="margin-top:18px;font-size:14px;color:var(--sub)">📍 Balige, Sumatera Utara · siap WFO di Jakarta · magang 6 bulan mulai Februari 2027</p></div>
+  <div class="archf"><img src="i/me.webp" alt="Foto Natasya"></div>
+</div><span class="pg">Page 02 | About Me</span></div></section>
+
+<!-- EDUCATION -->
+<style>
+.tl{position:relative;margin-top:26px;display:grid;gap:12px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(#FF8CC6,#9B6BFF)}
+.tl button{position:relative;text-align:left;font:inherit;color:inherit;background:rgba(255,255,255,.7);border:1px solid #fff;border-radius:16px;padding:12px 16px;cursor:pointer;transition:.3s}
+.tl button::before{content:"";position:absolute;left:-25px;top:18px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--pink)}
+.tl button:hover,.tl button[aria-pressed=true]{background:#fff;transform:translateX(6px)}
+.tl small{color:#E0479A;font-weight:700}.tl b{display:block}.tl .x{display:none;font-size:14px;color:var(--sub);margin-top:4px}.tl button[aria-pressed=true] .x{display:block}
+.campus{background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:26px;padding:26px;text-align:center}
+</style>
+<section class="slide" id="edu"><div class="frame"><div class="g2">
+  <div><h2 class="ttl">Pendidikan</h2>
+    <div class="campus" style="margin-top:22px;text-align:left"><p style="font-size:13px;font-weight:700;color:#E0479A">INSTITUT TEKNOLOGI DEL · 2024 – 2027</p><h3 style="font-size:26px;margin-top:6px">D-III Teknologi Informasi</h3><p style="color:var(--sub);margin-top:6px">Semester 5 · perkiraan lulus September 2027</p></div>
+    <p style="margin-top:16px;font-size:14px;color:var(--sub)">Klik tahun di samping untuk melihat perjalanan proyekku selama kuliah →</p></div>
+  <div class="tl" id="tl"></div>
+</div><span class="pg">Page 03 | Pendidikan</span></div></section>
+
+<!-- CERTS -->
+<style>
+.stack{position:relative;height:420px}
+.stack button{position:absolute;width:min(360px,80%);border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;box-shadow:0 24px 44px -20px rgba(50,50,110,.55);transition:transform .45s cubic-bezier(.2,.8,.2,1),z-index 0s}
+.stack button:hover{transform:translateY(-12px) rotate(0) scale(1.04)!important;z-index:9}
+@media(max-width:860px){.stack{height:360px}}
+</style>
+<section class="slide" id="certs"><div class="frame"><div class="g2">
+  <div class="stack" id="stack"></div>
+  <div><h2 class="ttl">Sertifikasi</h2>
+    <p style="margin-top:20px;color:var(--sub);font-size:16px">Sertifikasi internasional di bidang AI dan database dari Amazon Web Services dan Oracle, serta sertifikat kompetensi Spec-Driven Development dengan Kiro dari Dicoding. Klik sertifikat untuk memperbesar.</p>
+    <div style="display:grid;gap:8px;margin-top:18px;font-size:14px">
+      <div class="chip">AWS Certified AI Practitioner · Nov 2026 – Nov 2029</div>
+      <div class="chip">Oracle AI Database Certified Foundations Associate · Sep 2026 – Sep 2028</div>
+      <div class="chip">Spec-Driven Development dengan Kiro · Dicoding · Des 2026</div>
+    </div></div>
+</div><span class="pg">Page 04 | Sertifikasi</span></div></section>
+
+<!-- SKILLS -->
+<style>
+.skillgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.sk{background:rgba(255,255,255,.72);border:1px solid #fff;border-radius:22px;padding:18px}
+.sk h3{font-size:15px;font-family:var(--sans);font-weight:700;margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
+.pills span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid #EADFF5;transition:.25s;cursor:default}
+.pills span:hover{background:var(--pink);color:#fff;transform:translateY(-3px)}
+.soft{list-style:none;margin:0;padding:0;display:grid;gap:8px}.soft li{display:flex;gap:10px;align-items:center;font-weight:500}.soft li::before{content:"✓";width:22px;height:22px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+@media(max-width:600px){.skillgrid{grid-template-columns:1fr}}
+</style>
+<section class="slide" id="skills"><div class="frame">
+  <h2 class="ttl">Skills</h2>
+  <div class="skillgrid">
+    <div class="sk"><h3>🎨 UI/UX Design</h3><div class="pills"><span>Figma</span><span>User flow</span><span>Wireframe</span><span>Prototipe high-fidelity</span><span>Style guide</span><span>Desain web &amp; mobile</span></div></div>
+    <div class="sk"><h3>💻 Frontend &amp; Mobile</h3><div class="pills"><span>Flutter (Dart)</span><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>Laravel Blade</span></div></div>
+    <div class="sk"><h3>🗄️ Backend &amp; Database</h3><div class="pills"><span>Laravel</span><span>Golang</span><span>MySQL</span><span>PostgreSQL</span><span>REST API</span></div></div>
+    <div class="sk"><h3>🌷 Soft skills</h3><ul class="soft"><li>Kerja sama tim</li><li>Komunikasi</li><li>Bertanggung jawab</li><li>Kemampuan beradaptasi</li><li>Teliti</li></ul></div>
+  </div>
+<span class="pg">Page 05 | Skills</span></div></section>
+
+<!-- ORG -->
+<style>
+.org{display:grid;gap:14px;margin-top:22px}
+.org div{background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:22px;padding:18px 20px}
+.org small{color:#E0479A;font-weight:700;font-size:12.5px}.org h3{font-family:var(--sans);font-size:18px;font-weight:700;margin-top:4px}
+</style>
+<section class="slide" id="org"><div class="frame"><div class="g2">
+  <div><h2 class="ttl" style="font-size:clamp(34px,5vw,60px)">Kepemimpinan &amp; Organisasi</h2>
+    <div class="org">
+      <div><small>BADAN EKSEKUTIF MAHASISWA · IT DEL</small><h3>Anggota Departemen Agama dan Sosial</h3><p style="color:var(--sub);font-size:14.5px;margin-top:4px">Terlibat dalam kegiatan keagamaan dan sosial mahasiswa di kampus.</p></div>
+      <div><small>STUDENT LEADERSHIP PROGRAM · 2025/2026</small><h3>Peserta</h3><p style="color:var(--sub);font-size:14.5px;margin-top:4px">Program kepemimpinan mahasiswa Institut Teknologi Del, dengan sertifikat penghargaan dari Wakil Rektor Bidang Akademik dan Kemahasiswaan.</p></div>
+    </div></div>
+  <button class="zoom" data-img="i/c-slp.jpg" style="border:0;padding:0;background:none;cursor:zoom-in;transform:rotate(2deg)"><img src="i/c-slp.jpg" alt="Sertifikat Student Leadership Program" style="border-radius:14px;box-shadow:0 24px 44px -20px rgba(50,50,110,.55)"></button>
+</div><span class="pg">Page 06 | Kepemimpinan &amp; Organisasi</span></div></section>
+
+<!-- PROJECTS -->
+<style>
+.pj .mock{position:relative;height:440px}
+.ph{position:absolute;width:200px;border-radius:30px;background:#1D1F2E;padding:7px;box-shadow:0 30px 60px -24px rgba(40,40,100,.6);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.ph:hover{transform:translateY(-14px) rotate(0)!important;z-index:5}
+.ph .s{border-radius:24px;overflow:hidden;aspect-ratio:393/820;background:#fff;position:relative}.ph .s img{width:100%}
+.auto img{animation:shot 14s ease-in-out infinite alternate}
+@keyframes shot{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(calc(-100% + var(--vh,400px)))}}
+.lap{position:absolute;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -24px rgba(40,40,100,.6);border:6px solid #1D1F2E}
+.sub2{font-size:14px;font-weight:700;color:#E0479A;margin-top:16px}
+.desc{color:var(--sub);font-size:15.5px;margin-top:8px}
+@media(max-width:860px){.pj .mock{height:380px}.ph{width:160px}}
+</style>
+<section class="slide pj" id="project-bs"><div class="frame"><div class="g2">
+  <div><h2 class="ttl">Bank Sampah</h2>
+    <p class="sub2">Aplikasi Bank Sampah Tarhilala, Toba · Proyek Akhir 2 · 2026</p>
+    <p class="desc">Satu aplikasi untuk tiga pengguna: nasabah menjual sampah dan menabung, driver menjemput lewat rute Google Maps, dan admin mengelola semuanya lewat dashboard web. Aku merancang alur, tampilan, dan style guide di Figma (50+ layar), lalu membangun tampilan mobile dengan Flutter.</p>
+    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:14px"><span class="chip">UI/UX Designer</span><span class="chip">Frontend</span><span class="chip">Figma · Flutter · Laravel · MySQL</span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn pinkb" data-open="bs" data-tab="0">Masalah → Solusi ♡</button><button class="btn whiteb" data-open="bs" data-tab="1">Coba prototipe ▶</button><button class="btn whiteb" data-open="bs" data-tab="2">Semua layar</button><a class="btn whiteb" href="https://www.figma.com/design/I92TodbOikoelEdz5e0TtY/Bank-Sampah-Tarhilala-%E2%80%93-UI-UX?node-id=1258-172">Buka di Figma ↗</a></div></div>
+  <div class="mock">
+    <div class="lap" style="left:0;top:40px;width:78%"><img src="i/bs-admin.jpg" alt="Dashboard admin"></div>
+    <div class="ph" style="right:16%;top:110px;transform:rotate(-6deg)"><div class="s auto"><img src="i/bs-dash.jpg" alt="Beranda nasabah"></div></div>
+    <div class="ph" style="right:0;top:150px;width:170px;transform:rotate(5deg)"><div class="s"><img src="i/bs-poin.jpg" alt="Tukar poin"></div></div>
+  </div>
+</div><span class="pg">Page 07 | Project</span></div></section>
+
+<section class="slide pj" id="project-py"><div class="frame"><div class="g2">
+  <div class="mock" id="pymock" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;height:auto;align-content:center"></div>
+  <div><h2 class="ttl">PosyanduCare</h2>
+    <p class="sub2">Aplikasi Posyandu Offline-First · Tugas Akhir · 2026 – sekarang</p>
+    <p class="desc">Aplikasi mobile untuk mencatat dan memantau tumbuh kembang serta kesehatan anak di Posyandu, dengan empat peran: orang tua, kader, bidan, dan sekretaris. Data tetap bisa dicatat tanpa internet, lalu tersinkron otomatis ke server saat sinyal kembali.</p>
+    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:14px"><span class="chip">UI/UX Designer</span><span class="chip">Frontend &amp; Backend</span><span class="chip">Figma · Flutter · Golang</span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn pinkb" data-open="py" data-tab="0">Masalah → Solusi ♡</button><button class="btn whiteb" data-open="py" data-tab="1">Lihat 12 menu</button></div></div>
+</div><span class="pg">Page 08 | Project</span></div></section>
+
+<section class="slide pj" id="project-lf"><div class="frame"><div class="g2">
+  <div><h2 class="ttl">Lost &amp; Found</h2>
+    <p class="sub2">Aplikasi Lost &amp; Found Mahasiswa IT Del · PAM &amp; SBD · 2025</p>
+    <p class="desc">Aplikasi mobile untuk melaporkan barang hilang dan temuan, mencari barang, mengajukan klaim, dan menerima notifikasi. Admin memverifikasi klaim dan mencatat bukti pengembalian.</p>
+    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:14px"><span class="chip">UI/UX Designer</span><span class="chip">Frontend</span><span class="chip">Flutter · Laravel · PostgreSQL</span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn pinkb" data-open="lf" data-tab="0">Masalah → Solusi ♡</button><button class="btn whiteb" data-open="lf" data-tab="1">Lihat alurnya</button></div></div>
+  <div style="display:grid;place-items:center"><div style="background:#fff;border-radius:40px;padding:30px;box-shadow:0 30px 60px -24px rgba(40,40,100,.5);transform:rotate(-3deg)"><img src="i/logo-lf.webp" alt="Logo Lost and Found" style="width:200px"></div></div>
+</div><span class="pg">Page 09 | Project</span></div></section>
+
+<section class="slide pj" id="project-ds"><div class="frame"><div class="g2">
+  <div class="mock"><div class="lap" style="left:0;right:0;top:50px"><div style="height:22px;background:#EEF0F5;display:flex;gap:6px;align-items:center;padding:0 10px"><i style="width:9px;height:9px;border-radius:50%;background:#FF5F57"></i><i style="width:9px;height:9px;border-radius:50%;background:#FEBC2E"></i><i style="width:9px;height:9px;border-radius:50%;background:#28C840"></i></div><div style="overflow:hidden;aspect-ratio:1100/620"><img src="i/desa.jpg" alt="Beranda Desa Tambunan" style="animation:pan 16s ease-in-out infinite alternate"></div></div></div>
+  <style>@keyframes pan{to{transform:scale(1.08) translateY(-2%)}}</style>
+  <div><h2 class="ttl">Desa Tambunan</h2>
+    <p class="sub2">Website Desa Tambunan · Proyek Akhir 1 · 2025</p>
+    <p class="desc">Website informasi desa berisi profil desa, berita, UMKM, wisata &amp; budaya, galeri, dan forum warga.</p>
+    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:14px"><span class="chip">UI/UX Designer</span><span class="chip">Frontend</span><span class="chip">Laravel · HTML &amp; CSS · Bootstrap</span></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn pinkb" data-open="ds" data-tab="0">Masalah → Solusi ♡</button><button class="btn whiteb" data-open="ds" data-tab="1">Struktur halaman</button></div></div>
+</div><span class="pg">Page 10 | Project</span></div></section>
+
+<!-- CONTACT -->
+<style>
+.cc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px;max-width:760px;margin-inline:auto}
+.cc>*{display:block;text-align:left;font:inherit;color:inherit;text-decoration:none;background:rgba(255,255,255,.8);border:1px solid #fff;border-radius:22px;padding:18px 20px;cursor:pointer;transition:.3s}
+.cc>*:hover{transform:translateY(-5px);background:#fff}
+.cc small{display:block;color:#E0479A;font-weight:700;font-size:12.5px}.cc strong{overflow-wrap:anywhere}
+@media(max-width:600px){.cc{grid-template-columns:1fr}}
+</style>
+<section class="slide" id="contact"><div class="frame" style="text-align:center">
+  <h2 class="big" style="font-size:clamp(56px,9vw,120px)">Terima kasih</h2>
+  <p style="font-size:18px;margin-top:10px;color:var(--sub)">Siap magang sebagai <b style="color:var(--ink)">UI/UX Designer</b> selama 6 bulan mulai Februari 2027, dan bersedia WFO.</p>
+  <div class="cc">
+    <button data-copy="tambunantasya2005@gmail.com"><small>EMAIL · KLIK UNTUK SALIN</small><strong>tambunantasya2005@gmail.com</strong></button>
+    <button data-copy="085359029478"><small>HP / WHATSAPP · KLIK UNTUK SALIN</small><strong>0853-5902-9478</strong></button>
+    <a href="https://www.linkedin.com/in/natasyatambunan/"><small>LINKEDIN ↗</small><strong>linkedin.com/in/natasyatambunan</strong></a>
+    <a href="https://github.com/natasyatambunan"><small>GITHUB ↗</small><strong>github.com/natasyatambunan</strong></a>
+  </div>
+  <a class="btn whiteb" href="#home" style="margin-top:24px">↑ Kembali ke awal</a>
+<span class="pg">Page 11 | Contact</span></div></section>
+</main>
+
+<style>
+dialog{width:min(980px,94vw);max-height:90vh;border:1.5px solid #fff;border-radius:30px;padding:0;background:rgba(255,255,255,.86);backdrop-filter:blur(24px);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(120,110,170,.35);backdrop-filter:blur(6px)}
+dialog[open]{animation:pop .4s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{transform:translateY(24px) scale(.97);filter:blur(6px)}}
+.dhd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 26px 0}
+.dhd h3{font-family:var(--serif);font-style:italic;font-size:clamp(30px,4vw,44px)}
+.xx{width:46px;height:46px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:22px;cursor:pointer;flex:none}
+.dtabs{display:flex;gap:6px;flex-wrap:wrap;padding:14px 26px 0}
+.dtabs button{font:600 14px var(--sans);border:1px solid #EADFF5;background:#fff;border-radius:999px;padding:0 16px;min-height:42px;cursor:pointer}
+.dtabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dbd{padding:20px 26px 28px}
+.proto{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px;align-items:center}
+.hot{position:absolute;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:0;background:rgba(255,140,198,.3);cursor:pointer;animation:ping 1.6s ease-out infinite}
+.hot::after{content:"";position:absolute;inset:18px;border-radius:50%;background:var(--pink)}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,140,198,.7)}100%{box-shadow:0 0 0 22px rgba(255,140,198,0)}}
+.steps{display:grid;gap:8px;margin-top:14px}.steps button{text-align:left;font:600 14.5px var(--sans);background:#fff;border:1px solid #EADFF5;border-radius:14px;padding:0 16px;min-height:48px;cursor:pointer}
+.steps button[aria-current=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.ptoast{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);background:#16A34A;color:#fff;font-weight:700;font-size:13px;padding:9px 13px;border-radius:12px;white-space:nowrap}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{margin:0;flex:none;scroll-snap-align:start;cursor:zoom-in}.gal figcaption{font-size:13px;color:var(--sub);margin-top:8px;max-width:240px}
+.icg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.icg button{background:#fff;border:2px solid #EADFF5;border-radius:18px;padding:12px 6px;cursor:pointer;font:600 12.5px var(--sans);color:var(--ink);transition:.25s}
+.icg button:hover{transform:translateY(-4px)}.icg button[aria-pressed=true]{border-color:var(--pink)}
+.icg img{width:min(72px,100%);margin:0 auto 4px}
+.info{margin-top:14px;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid #EADFF5}
+.fl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.fl button{font:600 14px var(--sans);background:#fff;border:1px solid #EADFF5;border-radius:14px;padding:0 15px;min-height:46px;cursor:pointer}.fl button[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}.fl span{color:#B9A8D6;font-weight:700}
+@media(max-width:760px){.proto{grid-template-columns:1fr}.icg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ms{display:grid;gap:12px}.msc{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:10px;align-items:stretch}
+.msc>div{background:#fff;border:1px solid #EADFF5;border-radius:18px;padding:14px 16px}.msc small{display:block;font-weight:700;font-size:12px;margin-bottom:4px}
+.msc .p small{color:#E0479A}.msc .s small{color:#0E9F78}.msc .s{background:#F1FFF9;border-color:#BFF0DF}.msc i{display:grid;place-items:center;font-style:normal;font-weight:700;color:#B9A8D6;font-size:20px}
+@media(max-width:640px){.msc{grid-template-columns:1fr}.msc i{transform:rotate(90deg);height:18px}}
+#toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:11px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.35s;z-index:90}
+#toast.show{opacity:1;transform:translateX(-50%)}
+#lb{position:fixed;inset:0;z-index:95;background:rgba(80,70,130,.55);backdrop-filter:blur(8px);display:none;place-items:center;padding:24px;cursor:zoom-out}#lb.on{display:grid}#lb img{max-height:90vh;max-width:92vw;border-radius:16px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5)}
+</style>
+<dialog id="dlg" aria-labelledby="dtt"><div class="dhd"><h3 id="dtt"></h3><button class="xx" id="dx" aria-label="Tutup">×</button></div><div class="dtabs" id="dtabs"></div><div class="dbd" id="dbd"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="lb"><img alt=""></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const toast=(()=>{let t;return m=>{const e=$('#toast');e.textContent=m;e.classList.add('show');clearTimeout(t);t=setTimeout(()=>e.classList.remove('show'),2200)}})();
+const zoom=src=>{$('#lb img').src=src;$('#lb').classList.add('on');if(dlg.open)dlg.appendChild($('#lb'))};
+$('#lb').addEventListener('click',()=>{$('#lb').classList.remove('on');document.body.appendChild($('#lb'))});
+
+/* timeline */
+const TL=[["2024","Masuk Institut Teknologi Del","Mulai kuliah D-III Teknologi Informasi."],["2025","Website Desa Tambunan & Lost and Found","Proyek Akhir 1 dan proyek mata kuliah PAM & SBD, sebagai UI/UX Designer dan Frontend Developer."],["2026","Bank Sampah Tarhilala","Proyek Akhir 2: merancang 50+ layar di Figma dan membangun aplikasi Flutter."],["2026 – sekarang","PosyanduCare (Tugas Akhir)","Aplikasi Posyandu offline-first dengan Flutter dan Golang."],["Feb 2027","Siap magang","Magang 6 bulan sebagai UI/UX Designer."]];
+$('#tl').innerHTML=TL.map((x,i)=>`<button aria-pressed="${i===0}"><small>${esc(x[0])}</small><b>${esc(x[1])}</b><span class="x">${esc(x[2])}</span></button>`).join('');
+$('#tl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#tl button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+
+/* cert stack */
+const C=[["i/c-aws.jpg","AWS Certified AI Practitioner",0,10,-6],["i/c-oracle.jpg","Oracle AI Database Foundations",22,80,4],["i/c-dicoding.jpg","Dicoding Kiro",6,170,-3]];
+$('#stack').innerHTML=C.map(([s,a,l,t,r],i)=>`<button style="left:${l}%;top:${t}px;transform:rotate(${r}deg);z-index:${i+1}" data-img="${s}" aria-label="Perbesar ${esc(a)}"><img src="${s}" alt="${esc(a)}"></button>`).join('');
+
+/* posyandu mock */
+const I=[["pendaftaran","Pendaftaran","Mendaftarkan anak dan keluarga sebagai peserta Posyandu."],["data_keluarga","Data keluarga","Menyimpan data keluarga dan anak yang terdaftar."],["antropometri","Antropometri","Mencatat ukuran tubuh anak seperti berat dan tinggi badan."],["grafik_anak","Grafik anak","Menampilkan perkembangan pertumbuhan anak dari waktu ke waktu."],["imunisasi","Imunisasi","Mencatat riwayat imunisasi anak."],["vitamin_pmt","Vitamin & PMT","Mencatat pemberian vitamin dan makanan tambahan."],["jadwal","Jadwal","Menampilkan jadwal kegiatan Posyandu."],["qr_chekin","QR check-in","Kehadiran peserta dicatat dengan memindai kode QR."],["deteksi_dini","Deteksi dini","Membantu menandai kondisi anak yang perlu perhatian."],["surat_rujukan","Surat rujukan","Membuat surat rujukan bila anak perlu diperiksa lebih lanjut."],["rekap_skdn","Rekap SKDN","Rekap data kegiatan Posyandu dalam format SKDN."],["buku_panduan","Buku panduan","Panduan penggunaan aplikasi untuk kader."]];
+$('#pymock').innerHTML=I.slice(0,6).map(([f,n],k)=>`<button data-open="py" data-i="${k}" style="background:rgba(255,255,255,.85);border:1px solid #fff;border-radius:22px;padding:14px 6px 10px;cursor:pointer;font:600 13px var(--sans);color:var(--ink)"><img src="i/py-${f}.webp" alt="" style="width:80px;margin:0 auto 4px;animation:flap ${5+k%3}s ease-in-out infinite;animation-delay:${-k*.5}s">${esc(n)}</button>`).join('');
+
+/* dialogs */
+const dlg=$('#dlg');
+const BS={login:{img:"i/bs-login.jpg",n:"1 · Login",hot:[[50,70.4,"dash","Masuk"]]},dash:{img:"i/bs-dash.jpg",n:"2 · Beranda nasabah",hot:[[62,64.3,"poin","Buka Poin"],[62,51.5,"edu","Buka Panduan"]]},poin:{img:"i/bs-poin.jpg",n:"3 · Tukar poin",hot:[[9,18.4,"dash","Kembali"],[49,90,"ok","Konfirmasi"]]},edu:{img:"i/bs-edu.jpg",n:"4 · Panduan jual sampah",hot:[[7,18,"dash","Kembali"]]}};
+const GAL=[["i/bs-login.jpg","Login"],["i/bs-dash.jpg","Beranda nasabah: saldo dan poin"],["i/bs-poin.jpg","Tukar poin reward"],["i/bs-edu.jpg","Panduan jual sampah"],["i/bs-driver.jpg","Dashboard driver"],["i/bs-rute.jpg","Rute pengambilan + Google Maps"],["i/bs-admin.jpg","Dashboard admin web",1]];
+const LF=[["Lapor","Mahasiswa melaporkan barang yang hilang atau barang yang ditemukan di kampus."],["Cari & klaim","Mahasiswa mencari barang di daftar laporan, lalu mengajukan klaim atas barang miliknya."],["Verifikasi","Admin memeriksa klaim untuk memastikan barang diberikan ke pemilik yang benar."],["Selesai","Pemilik menerima notifikasi, dan admin mencatat bukti pengembalian barang."]];
+const DS=[["Beranda","Carousel foto desa dengan ajakan menuju berita, fasilitas, dan wisata, plus informasi desa terbaru."],["Berita","Kabar terbaru dari Desa Tambunan."],["UMKM","Usaha warga yang bisa dikenal pengunjung."],["Wisata & Budaya","Tempat menarik dan budaya di sekitar desa."],["Galeri","Momen-momen kegiatan desa."],["Forum","Ruang diskusi untuk warga."]];
+const phone=(src,alt,cls='')=>`<div class="ph" style="position:relative;width:100%"><div class="s ${cls}"><img src="${src}" alt="${esc(alt)}"></div></div>`;
+function bsProto(){$('#dbd').innerHTML=`<div class="proto"><div><p style="font-weight:700;font-size:18px">Coba sendiri, seperti di Figma ✨</p><p style="color:var(--sub);margin-top:6px">Ketuk titik pink di layar HP, atau pilih layar di bawah.</p><div class="steps" id="steps">${Object.entries(BS).map(([k,v])=>`<button data-k="${k}">${v.n}</button>`).join('')}</div></div><div class="ph" style="position:relative;width:100%"><div class="s" id="pscr"><img id="pimg" src="i/bs-login.jpg" alt="Layar prototipe" style="transition:opacity .2s"></div></div></div>`;
+  const pscr=$('#pscr'),pimg=$('#pimg');
+  const show=k=>{if(k==='ok'){const t=document.createElement('div');t.className='ptoast';t.textContent='✓ Penukaran poin berhasil';pscr.appendChild(t);setTimeout(()=>t.remove(),1800);return}
+    const v=BS[k];pimg.style.opacity=0;setTimeout(()=>{pimg.src=v.img;pimg.style.opacity=1},160);pscr.querySelectorAll('.hot').forEach(h=>h.remove());
+    v.hot.forEach(([x,y,to,l])=>{const b=document.createElement('button');b.className='hot';b.style.left=x+'%';b.style.top=y+'%';b.setAttribute('aria-label',l);b.addEventListener('click',()=>show(to));pscr.appendChild(b)});
+    $$('#steps button').forEach(b=>b.setAttribute('aria-current',b.dataset.k===k))};
+  $('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});show('login')}
+function bsGal(){$('#dbd').innerHTML=`<div class="gal">${GAL.map(([s,c,w])=>`<figure style="width:${w?'min(620px,80vw)':'200px'}" data-img="${s}">${w?`<img src="${s}" alt="${esc(c)}" style="border-radius:14px;border:6px solid #1D1F2E">`:phone(s,c)}<figcaption>${esc(c)}</figcaption></figure>`).join('')}</div><p style="font-size:13px;color:var(--sub);margin-top:8px">Klik layar untuk memperbesar · geser ke samping untuk melihat lainnya</p>`}
+function pyMenu(i=0){$('#dbd').innerHTML=`<div class="icg" id="icg">${I.map(([f,n],k)=>`<button data-i="${k}" aria-pressed="${k===i}"><img src="i/py-${f}.webp" alt="">${esc(n)}</button>`).join('')}</div><div class="info"><b id="it"></b><p id="id" style="color:var(--sub);margin-top:4px"></p></div>`;
+  const sh=k=>{$$('#icg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==k));$('#it').textContent=I[k][1];$('#id').textContent=I[k][2]};
+  $('#icg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sh(+b.dataset.i)});sh(i)}
+function flow(arr,arrow){$('#dbd').innerHTML=`<div class="fl" id="fl">${arr.map((x,i)=>(arrow&&i?'<span>→</span>':'')+`<button data-i="${i}" aria-pressed="${!i}">${arrow?i+1+'. ':''}${esc(x[0])}</button>`).join('')}</div><div class="info"><b id="ft"></b><p id="fd" style="color:var(--sub);margin-top:4px"></p></div>`;
+  const sh=k=>{$$('#fl button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==k));$('#ft').textContent=arr[k][0];$('#fd').textContent=arr[k][1]};
+  $('#fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)sh(+b.dataset.i)});sh(0)}
+const MS={
+ bs:[["Nasabah belum tahu sampah apa saja yang diterima dan bagaimana menyiapkannya.","Halaman Panduan Jual Sampah: daftar sampah yang belum diterima, ditambah 4 langkah pengemasan bergambar."],
+     ["Driver menjemput banyak titik dalam sehari dan bisa bingung urutannya.","Layar Rute Pengambilan: ringkasan titik, jarak, dan sisa tugas, status tiap titik (Selesai, Berikutnya, Menunggu), serta tombol langsung ke Google Maps."],
+     ["Nasabah butuh alasan untuk terus menabung sampah.","Sistem poin yang bisa ditukar reward, misalnya satu rak telur. Saldo dan poin selalu tampil di kartu paling atas beranda."],
+     ["Admin harus mengelola banyak jenis data sekaligus.","Dashboard web dengan ringkasan angka di atas dan menu terpisah: Product, Billing, Employee, Customers, Location, Library, Reward."]],
+ py:[["Sinyal internet di Posyandu sering tidak stabil, padahal data harus dicatat saat kegiatan berlangsung.","Offline-first: data disimpan dulu di HP dalam database lokal terenkripsi, diberi status menunggu, tersinkron, atau gagal, lalu dikirim otomatis ke server saat internet kembali."],
+     ["Orang tua, kader, bidan, dan sekretaris punya kebutuhan yang berbeda.","Empat tampilan sesuai peran. Orang tua melihat riwayat dan grafik anak, kader mencatat pengukuran, bidan memeriksa dan membuat rujukan, sekretaris mengelola jadwal, akun, dan laporan bulanan."],
+     ["Antrean dan pencatatan kehadiran memakan waktu saat Posyandu ramai.","Kartu antrean dengan kode QR. Kader cukup memindai QR untuk mencatat kehadiran."],
+     ["Menilai apakah pertumbuhan anak normal butuh acuan yang jelas.","Grafik pertumbuhan berdasarkan standar antropometri WHO, dan deteksi dini perkembangan dengan KPSP."],
+     ["Akun harus aman tapi tetap mudah dipakai kader dan orang tua.","Masuk dengan PIN dan verifikasi OTP."]],
+ lf:[["Barang temuan bisa diklaim oleh orang yang bukan pemiliknya.","Pengklaim wajib menjelaskan ciri khusus barang sebagai bukti kepemilikan, lalu admin memvalidasi sebelum barang diserahkan."],
+     ["Laporan asal-asalan bisa membuat daftar barang jadi berantakan.","Laporan baru berstatus Menunggu Verifikasi dan baru tampil setelah diperiksa admin."],
+     ["Pelapor ingin tahu perkembangan barangnya tanpa harus bertanya.","Halaman untuk melacak status laporan, ditambah notifikasi saat ada klaim atau perubahan status."],
+     ["Serah terima barang perlu bukti yang jelas.","Admin mengunggah foto bukti pengembalian, dari kamera atau galeri."]],
+ ds:[["Informasi desa tersebar dan sulit ditemukan warga maupun pengunjung.","Satu website dengan menu yang jelas: berita, fasilitas, UMKM, wisata & budaya, dan galeri."],
+     ["Warga butuh tempat untuk berdiskusi dan bertanya.","Forum warga yang bisa diberi komentar."],
+     ["Perangkat desa perlu memperbarui isi website tanpa harus bisa coding.","Dashboard admin untuk menambah, mengubah, dan menghapus berita, fasilitas, UMKM, wisata, galeri, dan informasi."]]};
+const msView=k=>()=>{$('#dbd').innerHTML=`<p style="color:var(--sub);margin-bottom:14px">Masalah yang aku temui saat merancang, dan solusi desain yang aku buat.</p><div class="ms">${MS[k].map(([p,s])=>`<div class="msc"><div class="p"><small>MASALAH</small>${esc(p)}</div><i>→</i><div class="s"><small>SOLUSI</small>${esc(s)}</div></div>`).join('')}</div>`};
+const D={bs:{t:"Bank Sampah Tarhilala",tabs:[["Masalah → Solusi",msView("bs")],["Prototipe ▶",bsProto],["Galeri layar",bsGal]]},py:{t:"PosyanduCare",tabs:[["Masalah → Solusi",msView("py")],["12 menu aplikasi",()=>pyMenu(D.py.i||0)]]},lf:{t:"Lost & Found IT Del",tabs:[["Masalah → Solusi",msView("lf")],["Alur utama",()=>flow(LF,1)],["Peran pengguna",()=>flow([["Mahasiswa","Melaporkan barang hilang atau temuan, mencari barang, mengajukan klaim, dan menerima notifikasi."],["Admin","Memverifikasi klaim dan mencatat bukti pengembalian barang."]])]]},ds:{t:"Website Desa Tambunan",tabs:[["Masalah → Solusi",msView("ds")],["Struktur halaman",()=>flow(DS)],["Tampilan beranda",()=>{$('#dbd').innerHTML=`<img src="i/desa.jpg" alt="Beranda Desa Tambunan" style="border-radius:14px;border:6px solid #1D1F2E;cursor:zoom-in" data-img="i/desa.jpg">`}]]}};
+function openD(k,tab){const d=D[k];$('#dtt').textContent=d.t;
+  $('#dtabs').innerHTML=d.tabs.map(([n],i)=>`<button data-t="${i}">${esc(n)}</button>`).join('');
+  const pick=i=>{$$('#dtabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==i));d.tabs[i][1]()};
+  $('#dtabs').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.t)};
+  pick(tab||0);dlg.showModal()}
+$('#dx').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+document.addEventListener('click',async e=>{
+  const o=e.target.closest('[data-open]');if(o){if(o.dataset.i)D.py.i=+o.dataset.i;else D.py.i=0;openD(o.dataset.open,o.dataset.i!==undefined&&o.dataset.open==='py'?1:+(o.dataset.tab||0));return}
+  const z=e.target.closest('[data-img]');if(z){zoom(z.dataset.img);return}
+  const c=e.target.closest('[data-copy]');if(c){try{await navigator.clipboard.writeText(c.dataset.copy);toast('Tersalin ♡ '+c.dataset.copy)}catch(_){toast(c.dataset.copy)}}
+});
+
+/* slides: dots, menu, blur-in */
+const S=$$('.slide');const names={home:"Portofolio",about:"About Me",edu:"Pendidikan",certs:"Sertifikasi",skills:"Skills",org:"Organisasi","project-bs":"Bank Sampah","project-py":"PosyanduCare","project-lf":"Lost & Found","project-ds":"Desa Tambunan",contact:"Contact"};
+$('#dots').innerHTML=S.map(s=>`<a href="#${s.id}" aria-label="${esc(names[s.id])}" title="${esc(names[s.id])}"></a>`).join('');
+const grp=id=>id==='home'?'home':id.startsWith('project')?'project':id==='contact'?'contact':'about';
+S.forEach((s,i)=>{if(i)s.classList.add('pre')});
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>.45){const id=en.target.id;en.target.classList.remove('pre');
+  $$('#dots a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));$$('#menu a').forEach(a=>a.classList.toggle('on',a.dataset.g===grp(id)))}}),{threshold:[.45,.6]});
+S.forEach(s=>io.observe(s));
+addEventListener('keydown',e=>{if(dlg.open||e.target.closest('input,textarea'))return;const cur=S.findIndex(s=>s.getBoundingClientRect().top>-innerHeight/2);if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();S[Math.min(cur+1,S.length-1)].scrollIntoView({behavior:'smooth'})}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();S[Math.max(cur-1,0)].scrollIntoView({behavior:'smooth'})}});
+
+const setVh=()=>$$('.auto').forEach(s=>s.style.setProperty('--vh',s.clientHeight+'px'));
+const ro=new ResizeObserver(setVh);$$('.auto').forEach(s=>ro.observe(s));setVh();
+}
+</script>
+</body>
+</html>
